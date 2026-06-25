@@ -36,4 +36,4 @@ and employee satisfaction levels.
 ![Page2](Page2_Salary_Satisfaction.png)
 
 ### Page 3 - Employee Profile
-![Page3](Page3_Employee_Profile.png)
+![Page3](Page3_Employee_Profile_Analysis.png)
